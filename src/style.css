@@ -1,0 +1,24 @@
+@import url("https://googleapis.com")
+:root {
+    --base: hsl(220, 70%, 12%);
+    --secondary: hsl(220, 25%, 75%);
+    --accent: hsl(45, 85%, 60%);
+    --font-heading: "Instrument Serif", serif;
+    --font-body: "Instrument Sans", sans-serif;
+}
+
+body {
+    background: var(--base);
+}
+
+
+h1 {
+    color: var(--secondary);
+    font-family: var(--font-heading);
+    font-size: 4rem; 
+}
+
+.centre_container {
+    display: flex;
+}
+
